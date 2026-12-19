@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+fonts/
+models/
+.crew_*
+.env
+.env.*
+!.env.example

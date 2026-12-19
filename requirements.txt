@@ -1,0 +1,10 @@
+google-genai==3.11.1
+sounddevice==0.5.6
+numpy==2.5.5
+mss==10.2.0
+pillow==13.0.0
+uiautomation==2.0.29
+pytest==9.2.0
+truststore==0.10.5
+onnxruntime==1.32.0
+moderngl==5.13.0

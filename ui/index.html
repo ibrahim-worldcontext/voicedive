@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VoiceDive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dock">
+    <canvas id="cloud" class="pywebview-drag-region" title="Click to mute · drag to move"></canvas>
+    <div id="tag" class="tag pywebview-drag-region">
+      <span id="label" class="label pywebview-drag-region">Waking up</span>
+      <button id="close" title="Quit VoiceDive" aria-label="Quit">
+        <svg viewBox="0 0 12 12"><path d="M3.5 3.5l5 5M8.5 3.5l-5 5"/></svg>
+      </button>
+    </div>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#0b0c10;user-select:none;
+  font-family:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{display:flex;justify-content:center;align-items:flex-start;padding-top:2px}
+
+.dock{display:flex;flex-direction:column;align-items:center}
+
+#cloud{width:92px;height:92px;cursor:pointer;display:block}
+
+.tag{margin-top:-10px;display:flex;align-items:center;gap:8px;height:28px;max-width:440px;
+  padding:0 5px 0 13px;border-radius:14px;background:#1b1c21;
+  box-shadow:0 0 0 1px rgba(255,255,255,.11) inset}
+.label{font-size:12.5px;font-weight:600;color:#fff;letter-spacing:.1px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:400px}
+.label .q{color:#cfe6ff}
+.label .ok{color:#7ee2a8}
+.label .bad{color:#ff8a95}
+.label .dim{color:rgba(255,255,255,.6);font-weight:500}
+
+#close{width:18px;height:18px;border-radius:50%;border:0;flex:none;cursor:pointer;display:grid;place-items:center;
+  background:#e9ecf2;transition:transform .15s, background .15s}
+#close:hover{background:#fff;transform:scale(1.12)}
+#close svg{width:10px;height:10px;fill:none;stroke:#15161b;stroke-width:1.8;stroke-linecap:round}
